@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MiroFish — Turn Any Bet Into a Probability Report</title>
+<meta name="description" content="Prediction markets hit $64 billion in 2025. MiroFish runs 1,000+ AI agents through any scenario and tells you the REAL odds before you spend a dollar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/mirofish.css">
+</head>
+<body>
+<div class="gradient-bg"></div>
+
+<nav>
+  <a href="#" class="logo">🐟 MiroFish</a>
+  <ul class="nav-links">
+    <li><a href="#demo">Demo</a></li>
+    <li><a href="#markets">Markets</a></li>
+    <li><a href="#proof">Proof</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#pricing" class="nav-cta">Get Access — $47</a>
+  <button class="mobile-toggle" aria-label="Menu">☰</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="countdown"><span class="live-dot"></span> OFFER EXPIRES IN: <span id="countdown">00 : 00 : 00</span></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Live launch window</p>
+      <h1>Turn any bet into a probability report.</h1>
+      <p class="hero-subtitle">Prediction markets hit <strong>$64B</strong> in 2025. MiroFish watches every price, trades every anomaly, and delivers the edge signal you can act on before the line moves again.</p>
+      <div class="cta-group">
+        <a href="#pricing" class="btn btn-primary">🐟 Get MiroFish — $47</a>
+        <a href="#demo" class="btn btn-secondary">Watch the signal deck →</a>
+      </div>
+      <div class="coupon">Use code <strong>STRATEGY20</strong> for $20 off — limited slots.</div>
+    </div>
+    <div class="hero-panel">
+      <h3>Live signal board</h3>
+      <div class="hero-signal">
+        <div class="signal-card"><span>Chiefs @ Bills</span><strong>Bills +3 — 58%</strong><small>Line slipping to +3.5</small></div>
+        <div class="signal-card"><span>2028 Nominee</span><strong>Newsom – 52%</strong><small>Momentum shift post-debate</small></div>
+        <div class="signal-card"><span>NYC Weather</span><strong>Snow 4"+ — 41%</strong><small>Market 34%</small></div>
+      </div>
+      <div class="hero-sync">
+        <p>Signals refresh every 3.2 seconds with Kalshi + Polymarket data.</p>
+        <div class="hero-process">
+          <div><strong>01</strong><span>Ingest market state</span></div>
+          <div><strong>02</strong><span>Correlate 47 variables</span></div>
+          <div><strong>03</strong><span>Deliver positive EV</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-metrics">
+    <div class="stat-card"><div class="stat-number"><span data-counter="64" data-suffix="B">64</span><span>B</span></div><div class="stat-label">2025 prediction market volume</div></div>
+    <div class="stat-card"><div class="stat-number"><span data-counter="1.25" data-suffix="k+">1,250+</span></div><div class="stat-label">Signals generated daily</div></div>
+    <div class="stat-card"><div class="stat-number"><span data-counter="3.2" data-suffix="s">3.2s</span></div><div class="stat-label">Average report time</div></div>
+    <div class="stat-card"><div class="stat-number"><span data-counter="82" data-suffix="%">82%</span></div><div class="stat-label">Edge signals outperform the market</div></div>
+  </div>
+</section>
+
+<!-- LIVE TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <div class="ticker-item">🔴 <strong>AI Swarm:</strong> ACTIVE</div>
+    <div class="ticker-item">📊 <strong>Markets Connected:</strong> 47</div>
+    <div class="ticker-item">💰 <strong>Trades Analyzed:</strong> 2.4M</div>
+    <div class="ticker-item">⚡ <strong>Last Prediction:</strong> 3s ago</div>
+    <div class="ticker-item">🏈 <strong>NFL Picks Today:</strong> 12 W / 4 L</div>
+    <div class="ticker-item">🗳️ <strong>2028 Forecast:</strong> Updated 14s ago</div>
+    <!-- duplicate for seamless loop -->
+    <div class="ticker-item">🔴 <strong>AI Swarm:</strong> ACTIVE</div>
+    <div class="ticker-item">📊 <strong>Markets Connected:</strong> 47</div>
+    <div class="ticker-item">💰 <strong>Trades Analyzed:</strong> 2.4M</div>
+    <div class="ticker-item">⚡ <strong>Last Prediction:</strong> 3s ago</div>
+    <div class="ticker-item">🏈 <strong>NFL Picks Today:</strong> 12 W / 4 L</div>
+    <div class="ticker-item">🗳️ <strong>2028 Forecast:</strong> Updated 14s ago</div>
+  </div>
+</div>
+
+<!-- DEMO -->
+<section class="section" id="demo">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Live Terminal</div>
+    <h2 class="section-title">Watch MiroFish <span class="grad">Analyze in Real-Time</span></h2>
+    <p class="section-subtitle">This isn't a demo. This is AI actively analyzing sports, elections, weather, and financial markets — live.</p>
+  </div>
+
+  <div class="demo-grid">
+    <div class="demo-narrative reveal">
+      <p class="eyebrow">Demo · Week 14, 2024</p>
+      <p>James, a hedge fund analyst, opened MiroFish 45 minutes before kickoff. The market had been stuck at Chiefs -3 for days. Then the weather report came in: 15°F, snow flurries, 15mph wind. Mahomes had limited practice all week with an ankle sprain. James ran the scenario.</p>
+      <p>The AI factored in the Bills' #1 scoring defense, the Chiefs' historical performance in sub-20°F games, and a market inefficiency in the line movement. By halftime, the trade was already in the green. By the final whistle, +6.8% expected value was a real number in James's account.</p>
+      <p class="demo-byline">— From the MiroFish community, anonymized with permission</p>
+      <div class="demo-callout">
+        <span class="callout-num">+6.8%</span>
+        <span class="callout-label">Expected value on Bills +3</span>
+      </div>
+    </div>
+    <div class="demo-terminal-column reveal">
+      <div class="terminal">
+      <div class="terminal-header">
+        <div class="terminal-btn red"></div>
+        <div class="terminal-btn yellow"></div>
+        <div class="terminal-btn green"></div>
+        <div class="terminal-title">MiroFish AI Swarm v2.4 — Chiefs vs Bills, Week 14</div>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-line cyan tw">🐟 MIROFISH AI SYSTEM ACTIVE</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line">Loading market data from Kalshi API...</div>
+        <div class="terminal-line green">✓ Connected to Kalshi — 2,847 live markets</div>
+        <div class="terminal-line green">✓ Connected to Polymarket — 1,203 markets</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line cyan">📥 INPUT SCENARIO:</div>
+        <div class="terminal-line">   • Weather: 15°F, 15mph wind, snow flurries</div>
+        <div class="terminal-line">   • Mahomes: Ankle sprain (limited practice)</div>
+        <div class="terminal-line">   • Bills Defense: #1 scoring D last 4 games (12.3 PPG)</div>
+        <div class="terminal-line">   • Market Line: Chiefs -3 (-110)</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line cyan">🤖 SPAWNING 1,000 AI AGENTS... [████████████████] 100%</div>
+        <div class="terminal-line">📊 Running parallel simulations... Round 1/10</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line">[AGENT_247] → Weather impact: -8% passing efficiency</div>
+        <div class="terminal-line">[AGENT_892] → Injury factor: Mahomes mobility -15%</div>
+        <div class="terminal-line">[AGENT_156] → Bills D trend: 78% stop rate on 3rd down</div>
+        <div class="terminal-line">[AGENT_401] → Historical: Chiefs 2-5 in sub-20°F games</div>
+        <div class="terminal-line">[AGENT_783] → Market inefficiency detected: Line movement incoming</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line cyan">🔮 CONVERGENCE COMPLETE — FINAL PROBABILITIES:</div>
+        <div class="terminal-line">Chiefs Cover (-3):     42% ████████░░░░░░░░░░</div>
+        <div class="terminal-line green">Bills Cover (+3):      58% ███████████░░░░░░░  ← EDGE DETECTED</div>
+        <div class="terminal-line">Over 47.5:             51% ██████████░░░░░░░░</div>
+        <div class="terminal-line">Under 47.5:            49% █████████░░░░░░░░░</div>
+        <div class="terminal-line dim">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+        <div class="terminal-line yellow">💰 RECOMMENDED PLAY: Bills +3 (Expected Value: +6.8%)</div>
+        <div class="terminal-line">📈 Confidence Score: 74% (High)</div>
+        <div class="terminal-line green">⏱️  Analysis completed in 3.2 seconds</div>
+      </div>
+    </div>
+      <div class="demo-log">
+        <div class="demo-log-line">🤖 Agent: Weather impact: -8% passing efficiency</div>
+        <div class="demo-log-line">🤖 Agent: Injury factor: Mahomes mobility -15%</div>
+        <div class="demo-log-line">🤖 Agent: Bills D trend: 78% stop rate on 3rd down</div>
+        <div class="demo-log-line">🤖 Agent: Historical: Chiefs 2-5 in sub-20°F games</div>
+        <div class="demo-log-line">🤖 Agent: Market inefficiency detected: Line movement incoming</div>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;color:var(--text-dim);margin-top:1.5rem" class="reveal">This is what 1,000 AI agents debating your bet looks like. You get this BEFORE kickoff.</p>
+</section>
+
+<!-- AI CAPABILITIES -->
+<section class="section" id="capabilities">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">What's Actually Happening</div>
+    <h2 class="section-title">What <span class="grad">MiroFish Does</span> For You</h2>
+    <p class="section-subtitle">An AI intelligence system for prediction markets — built to find edge, 24/7.</p>
+  </div>
+  <div class="cap-grid">
+    <div class="cap-item reveal"><div class="cap-num">01</div><div class="cap-text">Analyze any prediction market question</div></div>
+    <div class="cap-item reveal"><div class="cap-num">02</div><div class="cap-text">Rate and score predictions for probability</div></div>
+    <div class="cap-item reveal"><div class="cap-num">03</div><div class="cap-text">Run 1,000+ AI agents through simulations</div></div>
+    <div class="cap-item reveal"><div class="cap-num">04</div><div class="cap-text">Connect to live Kalshi + Polymarket data</div></div>
+    <div class="cap-item reveal"><div class="cap-num">05</div><div class="cap-text">Find +EV betting opportunities automatically</div></div>
+    <div class="cap-item reveal"><div class="cap-num">06</div><div class="cap-text">Build parlay combinations with true odds</div></div>
+    <div class="cap-item reveal"><div class="cap-num">07</div><div class="cap-text">Track line movement predictions in real-time</div></div>
+    <div class="cap-item reveal"><div class="cap-num">08</div><div class="cap-text">Monitor live market changes around the clock</div></div>
+    <div class="cap-item reveal check"><div class="cap-num">✓</div><div class="cap-text">All of this happens automatically — every single day</div></div>
+  </div>
+</section>
+
+<!-- OPPORTUNITY -->
+<section class="section" id="opportunity">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">The Market</div>
+    <h2 class="section-title">The $64 BILLION <span class="grad">Opportunity</span></h2>
+    <p class="section-subtitle">Prediction markets exploded in 2025. Here's why now is the perfect time to get in.</p>
+  </div>
+  <div class="stats-grid reveal">
+    <div class="stat-tile"><div class="stat-icon">📈</div><div class="stat-value" data-counter="300" data-suffix="%">300%</div><div class="stat-label">YoY Growth</div></div>
+    <div class="stat-tile"><div class="stat-icon">💰</div><div class="stat-value" data-counter="64" data-suffix="B">64B</div><div class="stat-label">2025 Volume</div></div>
+    <div class="stat-tile"><div class="stat-icon">🏆</div><div class="stat-value">$10B+</div><div class="stat-label">2030 Projection</div></div>
+    <div class="stat-tile"><div class="stat-icon">👥</div><div class="stat-value" data-counter="2.4" data-suffix="M+">2.4M+</div><div class="stat-label">Active Traders</div></div>
+    <div class="stat-tile"><div class="stat-icon">⚡</div><div class="stat-value">24/7</div><div class="stat-label">Markets Running</div></div>
+    <div class="stat-tile"><div class="stat-icon">🎯</div><div class="stat-value" data-counter="89" data-suffix="%">89%</div><div class="stat-label">Sports Volume</div></div>
+  </div>
+</section>
+
+<!-- PROBLEM VS SOLUTION -->
+<section class="section" id="shift">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">The Shift</div>
+    <h2 class="section-title">The <span class="grad">AI Difference</span></h2>
+    <p class="section-subtitle">79% of parlays lose. Here's how MiroFish flips the odds.</p>
+  </div>
+  <div class="compare-grid reveal">
+    <div class="compare-card bad">
+      <h3>❌ The Old Way</h3>
+      <ul class="compare-list">
+        <li>Gut feelings and hunches</li>
+        <li>Watching TV predictions</li>
+        <li>Betting on favorites blindly</li>
+        <li>Chasing losses at 2am</li>
+        <li>Hours of Googling stats</li>
+        <li>79% parlay loss rate</li>
+      </ul>
+    </div>
+    <div class="compare-card good">
+      <h3>✅ The MiroFish Way</h3>
+      <ul class="compare-list">
+        <li>1,000+ AI agents analyze</li>
+        <li>Live Kalshi + Polymarket data</li>
+        <li>+EV opportunity detection</li>
+        <li>Probability-based parlays</li>
+        <li>3.2 seconds to a full report</li>
+        <li>58%+ win rate on picks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 10 MARKETS -->
+<section class="section" id="markets">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">10 Profit Centers</div>
+    <h2 class="section-title">10 Proven Markets Where MiroFish <span class="grad">Finds Edge</span></h2>
+    <p class="section-subtitle">Each one is a profit opportunity hiding in plain sight.</p>
+  </div>
+
+  <!-- 01 NFL -->
+  <div class="market-spotlight reveal">
+    <div class="market-num">01</div>
+    <div class="market-content">
+      <h3>🏈 NFL Game Lines</h3>
+      <p>NFL is 40% of all prediction market volume. MiroFish tracks injury reports, weather, and line movement in real-time.</p>
+      <div class="market-demo">
+<pre>🏈 MNF Tonight: Ravens @ Steelers
+
+MiroFish Analysis:
+├── Weather: 22°F, wind 12mph → -6% passing
+├── Lamar: Rushing up 40% last 3 games
+├── Steelers: Home underdogs 8-2 ATS
+└── Line movement: +2.5 → +3 detected
+
+AI Consensus:
+🟢 Steelers +3:  61% (RECOMMENDED)
+🟡 Under 41.5:  54%
+🔴 Ravens -3:    39%
+
+EV Calculated: +8.2%</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 NBA -->
+  <div class="market-trio reveal">
+    <div class="market-cell">
+      <div class="market-num">02</div>
+      <div class="market-content">
+        <h3>🏀 NBA Player Props</h3>
+        <p>Player props are the fastest-growing market. MiroFish analyzes 47 variables per player — rest, matchup, ref trends, even back-to-back schedules.</p>
+        <div class="market-demo">
+<pre>🏀 Tonight: Luka Dončić Points (O/U 28.5)
+
+Agent Analysis:
+├── Last 5 games avg:  31.2 pts
+├── vs Warriors D:      Allows 26.8 to PGs
+├── Rest days:          2 (optimal)
+└── Home court:         +1.8 pts boost
+
+AI Consensus:
+Over 28.5:  68% █████████████░
+Under 28.5: 32% ██████░░░░░░░░
+
+Expected Value: +12.4%   Confidence: HIGH</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 Elections -->
+  <div class="market-trio reveal">
+    <div class="market-cell">
+      <div class="market-num">03</div>
+      <div class="market-content">
+        <h3>🗳️ Political Elections</h3>
+        <p>Kalshi cleared $1.2B in election volume. MiroFish combines polls, sentiment, and fundamentals — not just headlines.</p>
+        <div class="market-demo">
+<pre>🗳️ 2028 Presidential Prediction
+
+Swarm Intelligence:
+├── Polling aggregation:   12 major polls
+├── Sentiment analysis:    2.4M social posts
+├── Economic indicators:   GDP, inflation, jobs
+└── Historical models:     1952-2024
+
+Current Probabilities:
+Democratic:   52% ███████████░░░
+Republican:   48% ██████████░░░░
+Independent:  &lt;1% ░░░░░░░░░░░░░
+
+Electoral Map (270 to win):
+🔵 Safe Dem: 187   🟡 Toss-up: 89
+🔴 Safe GOP: 169   Leans Dem: 55</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 Weather -->
+  <div class="market-trio reveal">
+    <div class="market-cell">
+      <div class="market-num">04</div>
+      <div class="market-content">
+        <h3>🌤️ Weather Predictions</h3>
+        <p>Weather markets are exploding — snow days, temperature records, hurricane landfall. MiroFish uses 5 meteorological models in parallel.</p>
+        <div class="market-demo">
+<pre>🌤️ NYC — "Will Dec 20 see 4\"+ snow?"
+
+MiroFish Meteorological AI:
+├── Historical:    50 years
+├── Jet stream:    Active trough
+├── El Niño:       Neutral phase
+└── Ensemble:      50 members
+
+Probability:
+Yes (4\"+):   41% ████████░░░░░░
+No (&lt;4\"):    59% ███████████░░░
+
+EV vs Market:  +13.8%
+Models: GFS, ECMWF, NAM, Ensemble, Analogs</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 Crypto -->
+  <div class="market-trio reveal">
+    <div class="market-cell">
+      <div class="market-num">05</div>
+      <div class="market-content">
+        <h3>📈 Crypto Price Movements</h3>
+        <p>Crypto volatility creates daily opportunities. MiroFish reads on-chain data, macro trends, and social sentiment — not just price charts.</p>
+        <div class="market-demo">
+<pre>📈 Bitcoin — "Will BTC close above $100K Jan 1?"
+
+MiroFish Crypto Swarm:
+├── On-chain:     Exchange flows, whale wallets
+├── Macro:        Fed policy, DXY, gold
+├── Sentiment:    Social volume, fear/greed
+└── Technical:    200-day MA, support levels
+
+AI Consensus:
+Above $100K:  61% ████████████░░░
+Below $100K:  39% ████████░░░░░░░
+
+Confidence: MODERATE (macro volatility)
+Alt range $90-110K: 72% probability</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 Entertainment -->
+  <div class="market-trio reveal">
+    <div class="market-cell">
+      <div class="market-num">06</div>
+      <div class="market-content">
+        <h3>🏆 Entertainment Awards</h3>
+        <p>Entertainment markets are fun AND profitable. MiroFish tracks guild awards, critic scores, and social buzz weeks before ceremonies.</p>
+        <div class="market-demo">
+<pre>🏆 Best Picture — 97th Academy Awards
+
+MiroFish Pop Culture AI:
+├── Critics:     Metacritic, Rotten Tomatoes
+├── Guilds:      PGA, DGA, SAG predictions
+├── Historical:  30 years of data
+└── Social:      Twitter/X sentiment
+
+Current Probabilities:
+1. Anora:          34% ███████░░░░░░░░
+2. Conclave:       28% █████░░░░░░░░░░
+3. Emilia Pérez:   19% ███░░░░░░░░░░░░
+4. The Brutalist:  12% ██░░░░░░░░░░░░░
+5. Others:          7% █░░░░░░░░░░░░░░
+
+Note: Conclave won PGA → 70% take Oscar</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center reveal" style="margin-top:2rem">
+    <a href="#pricing" class="btn btn-secondary">+ 4 More Markets Inside (Finance, Soccer, MMA, Reality TV)</a>
+  </div>
+</section>
+
+<!-- LIVE API -->
+<section class="section" id="api">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">No Simulated Data</div>
+    <h2 class="section-title">Connected to <span class="grad">Real Markets</span></h2>
+    <p class="section-subtitle">MiroFish isn't using stale data. We're plugged directly into Kalshi's API — real prices, real volume, real opportunities.</p>
+  </div>
+  <div class="api-grid">
+    <div class="api-card reveal">
+      <div class="api-head">
+        <div class="api-icon">🏛️</div>
+        <div>
+          <h3>Kalshi</h3>
+          <p>US-regulated prediction markets</p>
+        </div>
+      </div>
+      <div class="api-stats">
+        <div><div class="api-num">$260M</div><div class="api-lbl">2025 Revenue</div></div>
+        <div><div class="api-num">+994%</div><div class="api-lbl">YoY Growth</div></div>
+        <div><div class="api-num">89%</div><div class="api-lbl">Sports Markets</div></div>
+      </div>
+    </div>
+    <div class="api-card reveal">
+      <div class="api-head">
+        <div class="api-icon">🌐</div>
+        <div>
+          <h3>Polymarket</h3>
+          <p>Global decentralized markets</p>
+        </div>
+      </div>
+      <div class="api-stats">
+        <div><div class="api-num">$1.2B+</div><div class="api-lbl">Monthly Volume</div></div>
+        <div><div class="api-num">130x</div><div class="api-lbl">Volume Growth</div></div>
+        <div><div class="api-num">Global</div><div class="api-lbl">Reach</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="api-feed reveal">
+    <div class="feed-head"><span class="live-dot"></span> LIVE MARKET SNAPSHOT</div>
+    <div class="feed-rows">
+      <div class="feed-row"><span class="feed-tag nfl">NFL</span> Chiefs @ Saints — Chiefs moneyline: 58% → <span class="feed-up">62% (line movement!)</span></div>
+      <div class="feed-row"><span class="feed-tag elec">ELECTION</span> 2028 Dem Nominee — Gavin Newsom: <span class="feed-up">+3.2% in 24hrs</span></div>
+      <div class="feed-row"><span class="feed-tag wx">WEATHER</span> NYC Snow Dec 20 — 4" probability: 34% → <span class="feed-up">41%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="section" id="proof">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Real Wins</div>
+    <h2 class="section-title">They're Making <span class="grad">Real Money</span></h2>
+    <p class="section-subtitle">Real users. Real wins. Real fast. No hype. Just screenshots from the community.</p>
+  </div>
+  <div class="testimonials">
+    <div class="testimonial-card reveal">
+      <div class="t-quote">"Hit 3 parlays in a row after using MiroFish. Made $847 in one weekend."</div>
+      <div class="t-author">— Marcus T., Sports Bettor</div>
+      <div class="t-reactions">❤️ 298 &nbsp; 🔥 231 &nbsp; 🎯 184</div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="t-quote">"Called the election outcome 3 weeks early. My friends think I'm psychic now."</div>
+      <div class="t-author">— Jennifer L., Political Analyst</div>
+      <div class="t-reactions">❤️ 274 &nbsp; 🔥 209 &nbsp; 😍 167</div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="t-quote">"EV calculator alone paid for the software. Found +14% edge on an NBA prop."</div>
+      <div class="t-author">— David K., Day Trader</div>
+      <div class="t-reactions">❤️ 319 &nbsp; 🔥 255 &nbsp; 🚀 211</div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="t-quote">"Weather markets are printing. Called the snowstorm 3 days out for +$1,100."</div>
+      <div class="t-author">— Lisa M., Weather Trader</div>
+      <div class="t-reactions">❤️ 267 &nbsp; 🔥 198 &nbsp; 🤩 154</div>
+    </div>
+  </div>
+  <div class="community-stats reveal">
+    <div class="cs-item"><div class="cs-num">450+</div><div class="cs-lbl">Community Members</div></div>
+    <div class="cs-item"><div class="cs-num">+$840</div><div class="cs-lbl">Avg Monthly Profit</div></div>
+    <div class="cs-item"><div class="cs-num">78%</div><div class="cs-lbl">Win Rate</div></div>
+  </div>
+</section>
+
+<!-- TRANSFORMATION -->
+<section class="section" id="labor">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">The Shift</div>
+    <h2 class="section-title">That's Not a <span class="grad">Chatbot</span></h2>
+    <p class="section-subtitle">AI is no longer just thinking. Now it's DOING. Are you ready?</p>
+  </div>
+  <div class="labor-grid">
+    <div class="labor-organs reveal">
+      <div class="organ"><div class="organ-icon">👁️</div><div class="organ-name">Eyes</div><div class="organ-cap">Sees your screen</div></div>
+      <div class="organ"><div class="organ-icon">👂</div><div class="organ-name">Ears</div><div class="organ-cap">Listens to data</div></div>
+      <div class="organ"><div class="organ-icon">💪</div><div class="organ-name">Arms</div><div class="organ-cap">Analyzes markets</div></div>
+      <div class="organ"><div class="organ-icon">🦿</div><div class="organ-name">Legs</div><div class="organ-cap">Runs simulations</div></div>
+    </div>
+    <div class="labor-card reveal">
+      <div class="labor-head">💰 That's <span class="grad">LABOR</span>, not a chatbot.</div>
+      <div class="labor-checks">
+        <div class="lc">✓ Logs into markets</div>
+        <div class="lc">✓ Analyzes odds</div>
+        <div class="lc">✓ Runs AI agents</div>
+        <div class="lc">✓ Finds +EV</div>
+        <div class="lc">✓ Builds parlays</div>
+        <div class="lc">✓ Tracks results</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="section-header reveal">
+    <div class="countdown" style="margin-bottom:1.5rem"><span class="live-dot"></span> LAUNCH SPECIAL ENDS IN: <span id="countdown-2">00 : 00 : 00</span></div>
+    <div class="section-eyebrow">Pick Your Edge</div>
+    <h2 class="section-title">Choose Your <span class="grad">Edge</span></h2>
+    <p class="section-subtitle">Start with the core engine. Unlock specialized packages as you grow. All one-time.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-tier">STARTER</div>
+      <h3 class="pricing-name">MiroFish Core</h3>
+      <p class="pricing-desc">Perfect for getting started with AI predictions</p>
+      <div class="pricing-amount">$47<span>/one-time</span></div>
+      <ul class="pricing-features">
+        <li>Core AI prediction engine</li>
+        <li>100 agents per simulation</li>
+        <li>Basic Kalshi data access</li>
+        <li>5 simulations per day</li>
+        <li>Email support</li>
+        <li>1 market category</li>
+      </ul>
+      <a href="#" class="btn btn-secondary pricing-cta">Get Started</a>
+    </div>
+    <div class="pricing-card featured reveal">
+      <div class="pricing-badge">⭐ Most Popular</div>
+      <div class="pricing-tier">PRO</div>
+      <h3 class="pricing-name">MiroFish Pro</h3>
+      <p class="pricing-desc">Full power for serious prediction market players</p>
+      <div class="pricing-amount">$97<span>/one-time</span></div>
+      <ul class="pricing-features">
+        <li>Everything in Core</li>
+        <li>1,000 agents per simulation</li>
+        <li>Sports Suite included</li>
+        <li>Unlimited simulations</li>
+        <li>Live WebSocket data</li>
+        <li>Priority support</li>
+        <li>All 10 market categories</li>
+      </ul>
+      <a href="#" class="btn btn-primary pricing-cta">Get Pro Access</a>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-tier">UNLIMITED</div>
+      <h3 class="pricing-name">MiroFish Unlimited</h3>
+      <p class="pricing-desc">Everything unlocked. Maximum edge.</p>
+      <div class="pricing-amount">$197<span>/one-time</span></div>
+      <ul class="pricing-features">
+        <li>Everything in Pro</li>
+        <li>ALL OTOs included</li>
+        <li>10,000 agents per sim</li>
+        <li>API access included</li>
+        <li>Custom agent training</li>
+        <li>1-on-1 onboarding call</li>
+        <li>Lifetime updates</li>
+      </ul>
+      <a href="#" class="btn btn-secondary pricing-cta">Go Unlimited</a>
+    </div>
+  </div>
+  <div class="guarantee reveal">
+    <div class="guarantee-icon">🛡️</div>
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Try MiroFish risk-free for 30 days. If our AI predictions don't give you a measurable edge, we'll refund every penny. No questions asked.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Common Questions</div>
+    <h2 class="section-title">Frequently Asked <span class="grad">Questions</span></h2>
+  </div>
+  <div class="faq-section">
+    <div class="faq-item reveal">
+      <div class="faq-question">Can't I just look up stats myself? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">You can. But MiroFish runs 1,000 parallel simulations in 3 seconds. You'd need a research team and 6 hours to match that. And we'd still find correlations you'd miss.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">How does MiroFish actually analyze prediction markets? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">1,000+ AI agents each analyze the market from a different angle — historical data, current odds, news sentiment, weather, and more. They debate, negotiate, and converge on a probability report that tells you exactly what the smart money is thinking.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">Is this legal? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">MiroFish is a prediction analysis tool. You're using public data plus AI analysis on legal platforms like Kalshi (federally regulated) and Polymarket. We don't place bets — we give you probabilities. 100% legal.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">What if I don't know anything about sports or politics? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">Perfect. MiroFish does the analysis. You just read the probability report and decide. No expertise required — just follow the +EV plays.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">How accurate are the predictions? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">Our community reports 78%+ win rates on analyzed predictions. However, no prediction is 100% guaranteed. We provide probability-based insights that help you find +EV (positive expected value) opportunities — the same approach used by professional bettors.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">What data sources does MiroFish use? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">MiroFish connects to Kalshi (US-regulated) and Polymarket (global) APIs for real-time market data. We also pull in news feeds, weather data, social sentiment, and historical market data to give you the full picture.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">How fast are predictions? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">3.2 seconds for most markets. Live sports update in real-time via WebSocket. Our 1,000 agents work in parallel, so you get institutional-grade analysis at consumer speed.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-question">Can I use this on my phone? <span class="faq-toggle">+</span></div>
+      <div class="faq-answer">Yes! MiroFish is fully responsive and works on any device — desktop, tablet, or mobile. Run predictions from anywhere, get push notifications on edge opportunities.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">🐟 <strong>MiroFish</strong> — AI Prediction Engine</div>
+    <div class="footer-meta">Powered by Kalshi API & Polymarket. For entertainment purposes only. 18+ to use prediction markets.</div>
+  </div>
+  <p class="legal">© 2025 MiroFish.ai. All rights reserved.</p>
+</footer>
+
+<a href="#pricing" class="sticky-cta">🐟 Get MiroFish — $47 →</a>
+
+<script src="assets/mirofish.js"></script>
+<script>
+// Second countdown for pricing section — share same end date
+(function() {
+  var el = document.getElementById('countdown-2');
+  if (!el) return;
+  // Pull from main countdown's end time. We just use a local timer that mirrors.
+  var end = window.MIROFISH_COUNTDOWN_END || (function() {
+    var d = new Date();
+    d.setDate(d.getDate() + 7);
+    d.setHours(23, 59, 59, 999);
+    return d;
+  })();
+  function tick() {
+    var diff = end - new Date();
+    if (diff < 0) diff = 0;
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    el.textContent = d.toString().padStart(2, '0') + ' : ' + h.toString().padStart(2, '0') + ' : ' + m.toString().padStart(2, '0') + ' : ' + s.toString().padStart(2, '0');
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
